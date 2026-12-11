@@ -15,22 +15,26 @@ As you read, take note of the Romantic imagery used to characterize the British 
 
 ## To The KING's Most Excellent Majesty. 1768.
 
-YOUR subjects hope, dread Sire—<br> 
+YOUR subjects hope, dread Sire—{% include essay/feature/aside.html
+   text="The use of the word "dread" here is as an adjective modifying "Sire." It's an archaic form of the word that connotes reverence or awe as opposed to fear." %}<br> 
 The crown upon your brows may flourish long,<br> 
 And that your arm may in your God be strong!<br> 
-O may your sceptre num’rous nations sway,<br> 
+O may your sceptre num’rous nations sway,{% include essay/feature/aside.html
+   text="The sceptre symbolizes absolute political authority; Wheatley Peters identifies the subjects of British imperial authority as "nations," which suggests the possibility for national identity within a unified empire." %}<br> 
 And all with love and readiness obey!<br> 
 
 &nbsp;But how shall we the *British* king reward!<br> 
 Rule thou in peace, our father, and our lord!<br> 
 Midst the remembrance of thy favours past,<br> 
 The meanest peasants most admire the last.{% include essay/feature/aside.html
-   text="Note from original printing: The Repeal of the Stamp Act." %}<br> 
+   text="Note from original printing: The Repeal of the Stamp Act. Editor's note: One interpretation of the reference to "the meanest peasants" is that it is rhetorical hyperbole, but the citizens who would have objected the most to the Stamp Act were not peasants, but the wealthy elite whose trade enterprise was being heavily taxed by the crown authority. An alternate interpretation of this line could imply that lower-class members of the British Empire benefitted more from the protections offered by the crown, and were thus more loyal and likely to respond favourably to acts of benevolence." %}<br> 
 May *George*, belov'd by all the nations round,<br> 
 Live with heav’ns choicest constant blessings crown’d!<br> 
 Great God, direct, and guard him from on high,<br> 
-And from his head let ev’ry evil fly!<br> 
-And may each clime with equal gladness see<br> 
+And from his head let ev’ry evil fly!{% include essay/feature/aside.html
+   text="Wheatley Peters admits the fallibility of the monarch and stresses the necessity for God's ultimate authority. Here she prays the king will remain pious because she believes it is important to his mandate." %}<br> 
+And may each clime with equal gladness see{% include essay/feature/aside.html
+   text="The word "clime" can be a synonym for climate, but in this context is meant to represent the numerous geographical regions under the dominion of the British Empire." %}<br> 
 A monarch’s smile can set his subjects free!<br>
 
 {% include essay/feature/image-gallery.html
